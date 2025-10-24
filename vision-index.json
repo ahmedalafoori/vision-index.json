@@ -1,0 +1,9 @@
+[
+  {
+    "id": "SKU-001",
+    "title": "منظار صيد 10x42",
+    "url": "/products/binocular-10x42",
+    "image": "https://your-cdn.com/images/binocular-10x42.jpg",
+    "embedding": [0.0012, -0.0345, 0.0099]
+  }
+]
